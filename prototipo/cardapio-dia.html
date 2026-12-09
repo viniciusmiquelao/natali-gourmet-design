@@ -1,0 +1,60 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Cardápio do dia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#121641;--mute:#5d5f78;--line:#d9d2c3;--paper:#f6f1e7;--green:#4f9a3c}
+body{background:var(--paper);font-family:'Archivo',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+#card{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.head{height:210px;flex:none;background:var(--ink);color:#fff;display:flex;align-items:center;gap:36px;padding:0 64px}
+.head img{width:128px;height:128px;border-radius:50%;flex:none}
+.head .n{font-weight:700;font-stretch:80%;font-size:26px;line-height:1;text-transform:uppercase;letter-spacing:.12em;color:#c9cbe0}
+.head .wd{font-weight:900;font-stretch:72%;font-size:64px;line-height:1;text-transform:uppercase;margin-top:12px;color:#fff}
+.head .day{font-weight:800;font-stretch:80%;font-size:40px;line-height:1;margin-top:8px;color:#f0c75e}
+.sizes{display:flex;gap:36px;margin:26px 64px 0;padding:22px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.sz{flex:1;display:flex;align-items:center;gap:16px}
+.sz .l{font-weight:900;font-stretch:75%;font-size:60px;line-height:.8}
+.sz .d{flex:1;white-space:nowrap;font-size:23px;line-height:1.3;color:var(--mute)}
+.sz .d b{display:block;color:var(--ink);font-weight:800;font-size:28px;margin-bottom:2px}
+.sz .d i{display:block;font-style:normal;color:var(--ink);font-weight:500}
+.sz .v{font-weight:800;font-stretch:85%;font-size:48px;line-height:1}
+.sz .v small{font-size:26px;font-weight:600;margin-right:4px;vertical-align:.7em}
+.sz+.sz{border-left:1px solid var(--line);padding-left:36px}
+.body{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;padding:4px 64px 0;flex:1}
+h2{font-weight:800;font-stretch:70%;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:38px 0 12px}
+ul{list-style:none}
+.carnes li{font-weight:700;font-size:36px;line-height:1.5}
+.guarn{display:grid;grid-template-columns:auto auto;grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:30px;justify-content:start}
+.guarn li{font-size:30px;line-height:1.75;white-space:nowrap}
+.price li{display:flex;justify-content:space-between;white-space:nowrap;font-size:32px;line-height:1.55;border-bottom:1px solid var(--line)}
+.price li:last-child{border-bottom:0}
+.price li span:last-child{font-weight:700}
+footer{flex:none;height:116px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+footer .h{font-size:27px;line-height:1.35;color:#c9cbe0}
+footer .h b{color:#fff;font-weight:700}
+footer .c{font-weight:800;font-stretch:80%;font-size:34px;text-align:right;line-height:1.1}
+footer .c small{display:block;font-weight:400;font-stretch:100%;font-size:21px;color:#c9cbe0;margin-top:4px}
+</style></head><body>
+<div id="card">
+ <div class="head"><img src="img/logo-600.png" alt="Natali Gourmet"><div><div class="n">Natali Gourmet · Cardápio de hoje</div><div class="wd">Segunda-feira</div><div class="day">7 de dezembro</div></div></div>
+ <div class="sizes">
+  <div class="sz"><div class="l">M</div><div class="d"><b>Marmitex média</b><i>1 carne à escolha</i><i>5 guarnições à escolha</i></div><div class="v"><small>R$</small>22</div></div>
+  <div class="sz"><div class="l">G</div><div class="d"><b>Marmitex grande</b><i>1 carne à escolha</i><i>6 guarnições à escolha</i></div><div class="v"><small>R$</small>24</div></div>
+ </div>
+ <div class="body">
+  <div>
+   <h2>Carnes</h2>
+   <ul class="carnes"><li>Bife acebolado</li><li>Frango grelhado</li><li>Linguiça toscana</li><li>Peixe frito</li></ul>
+   <h2>Guarnições</h2>
+   <ul class="guarn"><li>Arroz</li><li>Feijão carioca</li><li>Feijão tropeiro</li><li>Farofa</li><li>Couve refogada</li><li>Batata frita</li><li>Macarrão alho e óleo</li><li>Salada de tomate</li><li>Vinagrete</li><li>Purê de batata</li></ul>
+  </div>
+  <div>
+   <h2>Adicionais</h2>
+   <ul class="price"><li><span>Ovo</span><span>3,00</span></li><li><span>Bife extra</span><span>8,00</span></li></ul>
+   <h2>Bebidas</h2>
+   <ul class="price"><li><span>Coca-Cola lata</span><span>6,00</span></li><li><span>Guaraná lata</span><span>6,00</span></li><li><span>Suco de laranja</span><span>7,50</span></li><li><span>Água</span><span>3,00</span></li></ul>
+   <h2>Sobremesas</h2>
+   <ul class="price"><li><span>Pudim de leite</span><span>8,00</span></li><li><span>Mousse de maracujá</span><span>7,00</span></li><li><span>Brigadeiro</span><span>3,00</span></li></ul>
+  </div>
+ </div>
+ <footer><div class="h">Entregas a partir das <b>11h</b><br>Pedidos até as <b>13h30</b></div><div class="c">Responda esta mensagem<small>pra fazer seu pedido</small></div></footer>
+</div></body></html>

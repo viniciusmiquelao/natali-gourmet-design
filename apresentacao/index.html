@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natali Gourmet · Pedidos online · Apresentação</title>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Nunito:wght@400;600;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--w:1085px;--h:756px;--navy:#050a5a;--indigo:#313799;--green:#6aa84f;--green-d:#3d7a2a;--cream:#fffaf1;--ink:#1a1b3a;--muted:#5d6086;--line:#e6e2d6;--serif:'Arvo',Georgia,serif;--sans:'Nunito',system-ui,sans-serif;--mono:'Roboto Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;background:#e9eaf3;font-family:var(--sans);color:var(--ink)}
+html,body{overflow-x:hidden}#deck{transform-origin:0 0;margin:0}
+.cover,.divider,.page,.notes{width:var(--w);height:var(--h);margin:24px auto;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.1);overflow:hidden;page-break-after:always;break-after:page}
+.cover{padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;background:var(--cream)}
+.eyebrow,.foot{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.cover h1{font-family:var(--serif);font-weight:700;font-size:50px;line-height:1.1;margin:16px 0 22px;color:var(--navy)}
+.cover h1 em{font-style:normal;color:var(--green-d)}
+.cover .sub{font-size:16px;line-height:1.55;color:var(--muted);max-width:760px}
+.cover .logo{width:96px;height:96px;border-radius:50%;margin-bottom:28px}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.phase{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.phase .n{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--green-d)}
+.phase h3{font-family:var(--serif);font-size:19px;margin:8px 0 6px;color:var(--navy)}
+.phase p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.foot{display:flex;justify-content:space-between;color:#9a9cb8;font-size:10px}
+.divider{background:var(--navy);color:#fff;padding:96px 88px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.divider .n{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:#9bd37f}
+.divider h2{font-family:var(--serif);font-size:64px;line-height:1.05;margin:18px 0 22px}
+.divider p{font-size:17px;color:#d6d8f0;max-width:720px;line-height:1.55;margin:0}
+.divider .meta{position:absolute;bottom:64px;left:88px;right:88px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8e91c4}
+.page{display:flex;flex-direction:column}
+.page-head{padding:14px 22px 12px;border-bottom:1px solid var(--line)}
+.left{display:flex;align-items:baseline;gap:14px}
+.num{font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--green-d)}
+.title{font-family:var(--serif);font-weight:700;font-size:18px;color:var(--navy)}
+.sub{font-size:12px;color:var(--muted)}
+.stage{flex:1;min-height:0;background:#f6f5ee;display:flex}
+.split{align-items:center;justify-content:center;gap:56px;padding:20px 40px}
+.phone{height:100%;aspect-ratio:390/844;position:relative;border:6px solid var(--navy);border-radius:28px;overflow:hidden;background:#fff;flex:0 0 auto;max-height:100%}
+.phone iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;background:#fff}.shot{flex:1;min-height:0;position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.shot iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0}.wa iframe{flex:1;min-height:0;width:100%;border:0;background:#e9e6df}.phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.side{max-width:380px}
+.side .lead{font-family:var(--serif);font-size:22px;line-height:1.35;color:var(--navy);margin:0 0 18px}
+.side ul{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.7;color:var(--muted)}
+.full{flex-direction:column;padding:16px 22px;gap:10px}
+.full img{flex:1;min-height:0;width:100%;object-fit:contain;object-position:top;border:1px solid var(--line);border-radius:10px;background:#fff}
+.cap{margin:0;font-size:13px;color:var(--muted)}
+.wa{flex-direction:column;padding:14px 22px;gap:10px}
+.wa img{flex:1;min-height:0;width:100%;object-fit:contain}
+.notes{padding:52px 72px;display:flex;flex-direction:column}
+.notes h2{font-family:var(--serif);font-size:34px;margin:0 0 8px;color:var(--navy)}.notes h2 em{font-style:normal;color:var(--green-d)}
+.notes .lead{font-size:14px;color:var(--muted);max-width:720px;line-height:1.55;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;flex:1}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.card h3{font-family:var(--serif);font-size:16px;margin:6px 0;color:var(--navy)}.card p{margin:0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+@page{size:A4 landscape;margin:.5cm}
+@media print{html,body{background:#fff}#deck{margin:0 auto!important}.cover,.divider,.page,.notes{margin:0 auto;box-shadow:none}#deck{transform:none!important}}
+</style></head><body><div id="deck">
+<section class="cover"><div>
+<img class="logo" src="img/logo.png" alt="Natali Gourmet">
+<div class="eyebrow">Natali Gourmet · Pedidos online</div>
+<h1>Pedido <em>fácil</em> pro cliente,<br/>cozinha <em>organizada</em></h1>
+<p class="sub">Apresentação do protótipo: o cliente recebe o cardápio do dia em imagem no WhatsApp e pede ali mesmo, por texto ou áudio, o pedido cai no admin e na impressora térmica, e a Natali muda o cardápio todo dia sozinha.</p>
+<div class="phases">
+<div class="phase"><div class="n">CLIENTE</div><h3>Cardápio em imagem</h3><p>Imagem do cardápio do dia, sobremesas incluídas, gerada pelo painel e enviada no WhatsApp.</p></div>
+<div class="phase"><div class="n">ADMIN</div><h3>Gestão da cozinha</h3><p>3 telas: pedidos, cardápio do dia e impressão.</p></div>
+<div class="phase"><div class="n">WHATSAPP</div><h3>Atendente no WhatsApp</h3><p>Único canal de pedido. Conduz a conversa e entende áudio.</p></div>
+</div></div>
+<div class="foot"><span>v1 · Dezembro 2026</span><span>Mutual Tecnologia · Natali Gourmet</span></div></section>
+<section class="divider"><div class="n">CLIENTE</div><h2>Cardápio<br/>em imagem</h2><p>Não há site. O painel gera uma imagem com o cardápio do dia, com carnes, guarnições, adicionais, bebidas e sobremesas, e o atendente manda no WhatsApp com a legenda em texto. O pedido acontece na própria conversa.</p><div class="meta"><span>1 imagem</span><span>Natali Gourmet</span></div></section>
+<article class="page"><header class="page-head"><div class="left"><span class="num">01</span><span class="title">Cardápio do dia em imagem</span><span class="sub">Cliente · enviada no WhatsApp</span></div></header>
+<div class="stage split"><div style="height:100%;display:flex;align-items:center"><img src="proto/img/cardapio-dia.png" alt="Cardápio do dia" style="max-height:100%;width:auto;max-width:520px;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 10px #0002"></div><div class="side"><p class="lead">O cliente recebe o cardápio do dia como imagem no WhatsApp e responde ali pra pedir.</p><ul><li>Carnes, guarnições, adicionais, bebidas e sobremesas do dia</li><li>Gerada pelo painel (HTML) toda vez que a Natali muda o cardápio</li><li>Vai com legenda em texto, pro atendente ler e o cliente copiar</li><li>Entregas a partir das 11:00 (a Natali muda o horário no admin)</li><li>Marmitex M R$ 22,00 e G R$ 24,00</li></ul></div></div></article>
+<section class="divider"><div class="n">ADMIN</div><h2>Gestão<br/>da cozinha</h2><p>A Natali controla pedidos e cardápio sem depender de ninguém. O que ela liga ou desliga no dia é o que o cliente enxerga e o que o atendente oferece.</p><div class="meta"><span>3 telas</span><span>Natali Gourmet</span></div></section>
+<article class="page"><header class="page-head"><div class="left"><span class="num">02</span><span class="title">Admin · Pedidos</span><span class="sub">Pedidos do dia · mudança de status · observação do cliente em destaque · clique e teste</span></div></header>
+<div class="stage full"><div class="shot"><iframe class="fit" data-w="1440" data-h="900" src="proto/index.html?clean#/admin-pedidos" loading="lazy" title="Admin · Pedidos"></iframe></div><p class="cap">A cozinha acompanha os pedidos que chegam pelo WhatsApp e muda o status.</p></div></article><article class="page"><header class="page-head"><div class="left"><span class="num">03</span><span class="title">Admin · Cardápio do dia</span><span class="sub">Liga/desliga · preço · foto opcional · adicionar e remover itens · clique e teste</span></div></header>
+<div class="stage full"><div class="shot"><iframe class="fit" data-w="1440" data-h="900" src="proto/index.html?clean#/admin-cardapio" loading="lazy" title="Admin · Cardápio do dia"></iframe></div><p class="cap">A Natali liga e desliga carnes e guarnições, cria adicionais, bebidas e sobremesas, e define o horário de entrega. A imagem do cardápio é regerada a cada mudança.</p></div></article><article class="page"><header class="page-head"><div class="left"><span class="num">04</span><span class="title">Admin · Impressão</span><span class="sub">Botão imprimir · cupom com observações separadas por marmitex e do pedido · clique e teste</span></div></header>
+<div class="stage full"><div class="shot"><iframe class="fit" data-w="1440" data-h="900" src="proto/index.html?clean&open=cupom#/admin-pedidos" loading="lazy" title="Admin · Impressão"></iframe></div><p class="cap">Pedido formatado pra impressora térmica de 80 mm.</p></div></article>
+<section class="divider"><div class="n">WHATSAPP</div><h2>Atendente<br/>no WhatsApp</h2><p>O WhatsApp é o único canal do cliente, do cardápio ao pedido. Um atendente manda o cardápio em imagem e conduz a conversa com opções numeradas ou texto livre: tamanho, carne e guarnições, adicionais, bebida, sobremesa, endereço e pagamento. O cliente pode mandar áudio, que o atendente entende. Também responde o prato do dia e o status do pedido, e o pedido cai no admin e na impressora.</p><div class="meta"><span>1 tela, 5 momentos</span><span>Natali Gourmet</span></div></section>
+<article class="page"><header class="page-head"><div class="left"><span class="num">05</span><span class="title">Conversa no WhatsApp</span><span class="sub">Opções numeradas, texto ou áudio · consulta o prato do dia · pedido cai no painel</span></div></header>
+<div class="stage wa"><iframe src="proto/whatsapp.html" loading="lazy" title="Conversa no WhatsApp"></iframe></div></article>
+<section class="notes"><h2>Notas de <em>design</em> &amp; decisões</h2>
+<p class="lead">O que sustenta as telas e o que ainda precisa ser decidido com a Natali.</p>
+<div class="grid">
+<article class="card"><div class="num">01</div><h3>Cardápio em imagem, sem site</h3><p>A imagem é regerada a cada mudança no painel e vai com legenda em texto. Fora da janela de 24h do WhatsApp, mandar imagem exige template aprovado pela Meta; se o cliente chama primeiro, não.</p></article>
+<article class="card"><div class="num">02</div><h3>Limite por tamanho</h3><p>O cliente escolhe até 5 guarnições no M e até 6 no G, não é obrigatório completar. Falta confirmar se esse limite inclui a carne.</p></article>
+<article class="card"><div class="num">03</div><h3>Sem fidelidade</h3><p>A Natali decidiu não ter programa de fidelidade nem cashback. O cartãozinho de papel sai de cena e não entra nada no lugar.</p></article>
+<article class="card"><div class="num">04</div><h3>Impressora térmica</h3><p>Cupom de 80 mm desenhado. A impressão de verdade depende do modelo da impressora, que ainda não foi definido.</p></article>
+<article class="card"><div class="num">05</div><h3>Dados de exemplo</h3><p>Preços dos extras (exceto o ovo), as sobremesas, a cliente Mariana e os pedidos são inventados. Os valores reais entram na próxima etapa.</p></article>
+<article class="card"><div class="num">06</div><h3>WhatsApp é o canal de pedido</h3><p>Decidir entre um chip só pro restaurante ou o WhatsApp Business atual, e entre a API oficial da Meta ou um conector. Como é o único canal, isso muda custo e risco de bloqueio. No método não oficial não há botões, por isso o atendente usa opções numeradas e aceita texto livre.</p></article>
+</div><div class="foot" style="margin-top:16px"><span>Natali Gourmet</span><span>v1 · Dezembro 2026</span></div></section>
+</div>
+<script>
+function fit(){var d=document.getElementById('deck'),w=1085+16,cw=document.documentElement.clientWidth;var s=Math.min(1,cw/w);d.style.width=w+'px';d.style.transform='translateX('+((cw-w*s)/2)+'px) scale('+s+')';document.body.style.height=(d.scrollHeight*s)+'px'}
+function fitIf(){document.querySelectorAll('iframe.fit').forEach(function(f){var p=f.parentNode,w=+f.dataset.w,h=+f.dataset.h,sc=Math.min(p.clientWidth/w,p.clientHeight/h);if(p.classList.contains('phone')){sc=p.clientWidth/w;h=p.clientHeight/sc}f.style.width=w+'px';f.style.height=h+'px';f.style.transform='scale('+sc+')';f.style.left=((p.clientWidth-w*sc)/2)+'px';f.style.top=((p.clientHeight-h*sc)/2)+'px'})}
+addEventListener('load',function(){fit();fitIf()});addEventListener('resize',fitIf);addEventListener('resize',fit);
+</script></body></html>

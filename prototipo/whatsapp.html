@@ -1,0 +1,99 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natali Gourmet | Protótipo do atendente no WhatsApp</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#e9e6df;color:#1a1b3a;padding:24px}
+.wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.col{width:390px}
+.cap{font-size:13px;color:#5d6086;margin:0 4px 8px;font-weight:700}
+.ph{width:390px;min-height:844px;background:#efeae2;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px #0003;border:1px solid #cfc9bd}
+.bar{background:#075e54;color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px}
+.bar img{width:40px;height:40px;border-radius:50%}
+.bar b{display:block;font-size:16px}.bar small{font-size:12px;opacity:.85}
+.chat{flex:1;padding:12px 10px;display:flex;flex-direction:column;gap:6px;background-image:radial-gradient(#0000000a 1px,transparent 1px);background-size:14px 14px}
+.m{max-width:82%;min-width:88px;padding:7px 10px 18px;border-radius:10px;font-size:14.5px;line-height:1.35;position:relative;box-shadow:0 1px 1px #0002;white-space:pre-line}
+.m i{position:absolute;right:8px;bottom:3px;font-size:10.5px;color:#667781;font-style:normal}
+.b{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.c{background:#d9fdd3;align-self:flex-end;border-top-right-radius:2px}
+.day{align-self:center;background:#fff;font-size:12px;color:#667781;padding:3px 10px;border-radius:8px;box-shadow:0 1px 1px #0002}
+.q{align-self:flex-start;display:flex;flex-wrap:wrap;gap:6px;max-width:90%}
+.q span{background:#fff;color:#0a7d6e;border:1px solid #cfe6e1;border-radius:18px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.aud{display:flex;align-items:center;gap:8px;min-width:200px}
+.aud .p{width:28px;height:28px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:12px}
+.aud .w{flex:1;height:18px;background:repeating-linear-gradient(90deg,#8696a0 0 2px,transparent 2px 5px);opacity:.7}
+.note{align-self:center;background:#fff3c7;color:#6b5400;font-size:12px;padding:6px 10px;border-radius:8px;max-width:88%;text-align:center}
+.in{background:#f0f2f5;padding:8px 10px;display:flex;gap:8px;align-items:center}
+.in div{flex:1;background:#fff;border-radius:20px;padding:9px 14px;color:#8696a0;font-size:14px}
+.in span{width:38px;height:38px;border-radius:50%;background:#00a884;color:#fff;display:grid;place-items:center}
+.img{padding:4px 4px 18px;max-width:78%}.img img{display:block;width:100%;border-radius:7px}.img .cp{padding:6px 6px 0;font-size:13.5px;line-height:1.35}
+.adm{background:#fff;border-radius:16px;padding:16px;margin-top:16px;font-size:13.5px;box-shadow:0 2px 10px #0002;line-height:1.4}
+.adm h3{font-size:14px;margin-bottom:6px}
+</style></head><body>
+<div class="wrap" id="w"></div>
+<script>
+const logo='img/logo-192.png';
+const head=`<div class="bar"><img src="${logo}" alt=""><div><b>Natali Gourmet</b><small>atendente virtual, online</small></div></div>`;
+const inp=`<div class="in"><div>Mensagem</div><span>&#10148;</span></div>`;
+const B=(t,h='11:02')=>`<div class="m b">${t}<i>${h}</i></div>`;
+const C=(t,h='11:02')=>`<div class="m c">${t}<i>${h} ✓✓</i></div>`;
+const AUD=(d,h)=>C(`<div class="aud"><span class="p">&#9654;</span><span class="w"></span>${d}</div>`,h);
+const IMG=(cp,h='11:02')=>`<div class="m b img"><img src="img/cardapio-dia.png" alt="Cardápio do dia"><div class="cp">${cp}</div><i>${h}</i></div>`;
+const Q=a=>`<div class="q">${a.map(x=>`<span>${x}</span>`).join('')}</div>`;
+const tela=(cap,body,extra='')=>`<div class="col"><div class="cap">${cap}</div><div class="ph">${head}<div class="chat">${body}</div>${inp}</div>${extra}</div>`;
+const T=[
+tela('1. Cardápio em imagem e montagem',
+ `<div class="day">HOJE</div>`+
+ C('Oi, quero uma marmita','11:02')+
+ B('Oi, Mariana! Aqui é o atendente da Natali Gourmet 😊','11:02')+IMG('Cardápio de hoje 👆\nCarnes: bife acebolado, frango grelhado, linguiça toscana e peixe frito.','11:02')+`<div class="note">A imagem é gerada pelo painel com o cardápio que a Natali ligou hoje</div>`+B('Hoje as entregas começam às 11:00 e o pedido vai até as 13:30.\nQual tamanho você quer? Responda com o número:\n\n1 Marmitex M, R$ 22,00\n2 Marmitex G, R$ 24,00','11:02')+
+ C('1','11:03')+
+ B('Pra quem é essa marmitex? Escrevo o nome na tampa. Pode deixar em branco.','11:03')+
+ C('Mariana','11:03')+
+ B('Marmitex M da Mariana: 1 carne e até 5 guarnições. Qual carne hoje?\n\n1 Bife acebolado\n2 Frango grelhado\n3 Linguiça toscana\n4 Peixe frito','11:03')+
+ C('bife mesmo','11:03')+
+ B('Bife acebolado, ótimo! Agora escolha até 5 guarnições (pode ser menos). Pode mandar os nomes ou os números:\n\n1 Arroz\n2 Feijão carioca\n3 Feijão tropeiro\n4 Farofa\n5 Couve refogada\n6 Batata frita\n7 Macarrão alho e óleo\n8 Salada de tomate\n9 Vinagrete\n10 Purê de batata','11:03')),
+tela('2. Guarnições, extras, bebida e sobremesa',
+ C('1, 2, farofa, couve e vinagrete','11:04')+
+ B('Anotei: arroz, feijão carioca, farofa, couve refogada e vinagrete. São 5, o máximo do M ✅','11:04')+
+ B('Quer algum adicional? Responda com o número e a quantidade, ou 0 pra nenhum:\n\n1 Ovo, R$ 3,00 cada\n2 Bife extra, R$ 8,00\n3 Miolo de alcatra extra, R$ 10,00\n0 Não quero','11:04')+
+ C('1, 2 ovos','11:04')+
+ B('2 ovos, R$ 6,00. Quer bebida?\n\n1 Coca lata, R$ 6,00\n2 Guaraná lata, R$ 6,00\n3 Suco de laranja, R$ 7,50\n4 Água, R$ 3,00\n0 Não quero','11:04')+
+ AUD('0:04','11:05')+
+ `<div class="note">O atendente entende áudio e transcreve: "um suco de laranja"</div>`+
+ B('Anotado, 1 suco de laranja ✅ Quer uma sobremesa?\n\n1 Pudim de leite, R$ 8,00\n2 Mousse de maracujá, R$ 7,00\n3 Brigadeiro, R$ 3,00\n0 Não quero','11:05')+
+ C('1','11:05')+
+ B('Anotado, 1 pudim de leite ✅','11:05')),
+tela('3. Endereço, pagamento e confirmação',
+ B('Entrego no mesmo endereço do último pedido?\n📍 Rua das Acácias, 182, apto 301, Jardim América\n\n1 Sim, esse mesmo\n2 Outro endereço','11:05')+
+ C('1','11:05')+
+ B('Como vai pagar? Só na entrega.\n\n1 Dinheiro\n2 Pix\n3 Crédito\n4 Débito','11:05')+
+ C('dinheiro, tenho nota de 50','11:06')+
+ B('Troco para R$ 50 ✅','11:06')+
+ B('Resumo do pedido:\n\n1 Marmitex M (MARIANA), bife acebolado\narroz, feijão carioca, farofa, couve, vinagrete\n2 ovos\n1 suco de laranja\n1 pudim de leite\n\nTotal R$ 43,50, dinheiro, troco para 50\n\nPosso confirmar?\n\n1 Confirmar\n2 Mudar algo','11:06')),
+tela('4. Pedido enviado e conversa fora do roteiro',
+ C('confirmar','11:07')+
+ B('Pedido 342 enviado pra cozinha ✅ Já caiu na impressora.','11:07')+
+ `<div class="note">Pedido já impresso na cozinha e no painel da Natali, com a etiqueta "via WhatsApp"</div>`+
+ AUD('0:07','11:09')+
+ `<div class="note">O atendente entende áudio e transcreve: "tira a cebola do bife e troca o feijão por tropeiro"</div>`+
+ B('Entendi: sem cebola no bife e feijão tropeiro no lugar do carioca. Já avisei a cozinha ✅','11:09')+
+ C('quanto tempo falta?','11:30')+
+ B('O seu pedido saiu pra entrega agora 🛵','11:30')+
+ C('a Natali pode me ligar?','11:31')+
+ B('Claro. Chamei a Natali, ela te responde por aqui em instantes 🙂','11:31')+
+ `<div class="note">Quando o cliente pede uma pessoa, a conversa vai pra Natali com o resumo</div>`),
+tela('5. Cardápio do dia e consultas',
+ `<div class="day">OUTRO DIA</div>`+
+ C('qual o prato de hoje?','10:41')+
+ IMG('Hoje tem bife acebolado, frango grelhado, linguiça toscana e peixe frito, com 10 guarnições e 3 sobremesas. M R$ 22,00 e G R$ 24,00. Quer pedir?','10:41')+B('1 Quero pedir\n2 Só estava olhando','10:41')+`<div class="note">Mesma imagem, com legenda em texto pro atendente e pro cliente copiar</div>`+
+ C('tem peixe hoje?','10:42')+
+ B('Tem sim, peixe frito 🐟 Só não tem mais o miolo de alcatra extra, acabou.','10:42')+
+ AUD('0:05','10:43')+
+ `<div class="note">Transcrição: "tem pudim hoje?"</div>`+
+ B('Tem sim, pudim de leite, R$ 8,00 a fatia 🍮 Quer incluir no pedido?','10:43')+
+ C('como tá meu pedido?','11:50')+
+ B('Pedido 351: está sendo preparado na cozinha 👩‍🍳','11:50')+
+ `<div class="note">O atendente lê o mesmo cardápio e status de pedido do painel da Natali</div>`,
+ `<div class="adm"><h3>O WhatsApp é o canal de pedido e de cardápio</h3>O pedido entra no painel e na impressora com a etiqueta "via WhatsApp". O cliente também manda áudio, que o atendente entende. O que a Natali liga ou desliga no cardápio, sobremesas incluídas, vale na hora na imagem do cardápio e no atendente.</div>`)
+];
+document.getElementById('w').innerHTML=T.join('');
+</script></body></html>
