@@ -485,7 +485,7 @@ const AdminShell=(act,title,sub,actions,inner)=>H`<div class="adm"><aside><div c
 <a href="#/admin-cardapio" class="${act==='c'?'on':''}">Cardápio do dia</a>
 <a href="#/admin-pedidos" class="${act==='p'?'on':''}">Pedidos<span class="bn">${S.pedidos.filter(p=>p.st===0).length}</span></a>
 <a href="#/cupom">Modelo do cupom</a><span class="sp"></span>
-<a class="lnk" href="#/home">Ver cardápio do cliente &#8599;</a><a class="lnk" href="#/login" onclick="LG.estado='saiu'">Sair</a></aside>
+<a class="lnk" href="#/home">Ver cardápio do cliente &#8599;</a><a class="lnk" href="#/login" onclick="LG.estado='saiu'">Sair</a><a class="lnk" href="#/login" onclick="LG.estado='saiu'">Sair de todos os dispositivos</a></aside>
 <main><div class="ah"><div><h1>${title}</h1><div class="sub">${sub}</div></div><span class="sp"></span>${actions||''}</div>${inner}</main></div><button class="dev" onclick="devMenu()">Telas do protótipo</button>`;
 
 function tg(arr,i,extra=''){return `<button class="mini-tg ${arr[i].on?'on':''}" role="switch" aria-checked="${arr[i].on}" aria-label="Disponível" onclick="${extra}"></button>`}
@@ -579,7 +579,7 @@ function Login(){
 ${msg}
 <label for="em">E-mail</label><input id="em" class="in ${bad}" type="email" autocomplete="username" value="${e==='normal'?'':'ronei@nataligourmet.com.br'}" ${lock?'disabled':''}>
 <label for="pw">Senha</label><div class="pw"><input id="pw" class="in ${bad}" type="${LG.ver?'text':'password'}" autocomplete="current-password" value="${e==='normal'||e==='expirou'||e==='saiu'?'':'senhaerrada'}" ${lock?'disabled':''}><button type="button" onclick="lgVer()" aria-label="${LG.ver?'Ocultar':'Mostrar'} senha">${LG.ver?'Ocultar':'Mostrar'}</button></div>
-<label class="keep"><input type="checkbox" checked><span>Manter conectado neste aparelho<small>Fica 30 dias sem pedir a senha. Desmarque em computador compartilhado.</small></span></label>
+<label class="keep"><input type="checkbox" checked><span>Manter conectado neste aparelho<small>Fica 6 meses sem pedir a senha. Desmarque em computador compartilhado.</small></span></label>
 <button class="btn" ${lock?'disabled':''}>Entrar</button>
 <p class="help">Esqueceu a senha? <a href="https://wa.me/5532000000000">Chame a Mutual no WhatsApp</a></p></form></div>
 <button class="dev" onclick="loginMenu()">Estados do login</button>`;
