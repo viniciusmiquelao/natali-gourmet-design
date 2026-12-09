@@ -12,9 +12,9 @@ Não há site de pedido. O WhatsApp é o único canal do cliente. O painel (admi
 |---|---|---|
 | Admin: login (padrão, senha errada, bloqueado, sessão expirada, mobile) | telas/login-admin*.png, prototipo/index.html#/login | 2 |
 | Admin: cardápio do dia | telas/admin-cardapio.jpg | 3 |
-| Cardápio do dia em imagem (enviada no WhatsApp) | telas/cardapio-dia-imagem.png, prototipo/cardapio-dia.html | 3, 9 |
-| Admin: pedidos | telas/admin-pedidos.jpg | 4 |
-| Admin: impressão | telas/admin-impressao-cupom.jpg | 4, 10 |
+| Cardápio do dia em imagem (enviada no WhatsApp) | telas/cardapio-dia-imagem.png, prototipo/cardapio-dia.html | 4, 9 |
+| Admin: pedidos | telas/admin-pedidos.jpg | 5 |
+| Admin: impressão | telas/admin-impressao-cupom.jpg | 5, 10 |
 | Cupom 80 mm | telas/cupom-80mm.jpg | 10 |
 | Atendente no WhatsApp (5 momentos) | telas/whatsapp-atendente.jpg, prototipo/whatsapp.html | 6, 7, 8, 9 |
 
